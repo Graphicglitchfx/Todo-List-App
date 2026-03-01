@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Todo List</h1>
+    
+    <form id="todo-form">
+      <label for="task">Task:</label>
+      <input type="text" id="task" placeholder="e.g., Buy milk" required>
+      
+      <label for="priority">Priority:</label>
+      <select id="priority">
+        <option value="low">Low</option>
+        <option value="medium" selected>Medium</option>
+        <option value="high">High</option>
+      </select>
+      
+      <label for="due">Due Date:</label>
+      <input type="date" id="due">
+      
+      <button type="submit">Add Todo</button>
+    </form>
+    
+    <ul id="todo-list"></ul>
+    
+    <button id="clear-all">Clear All</button>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
